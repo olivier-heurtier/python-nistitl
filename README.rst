@@ -18,8 +18,8 @@ nistitl
     :target: https://pypi.org/project/nistitl/
     :alt: v?.?
 
-.. image:: https://codecov.io/gh/idemia/python-nistitl/branch/master/graph/badge.svg
-    :target: https://codecov.io/gh/idemia/python-nistitl
+.. image:: https://codecov.io/gh/olivier-heurtier/python-nistitl/branch/master/graph/badge.svg
+    :target: https://codecov.io/gh/olivier-heurtier/python-nistitl
     :alt: Code Coverage Status (Codecov)
 
 A pure Python library for parsing and generating `NIST-ITL <http://dx.doi.org/10.6028/NIST.SP.500-290e3>`_

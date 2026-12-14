@@ -2,8 +2,19 @@
 Release History
 ===============
 
+0.7
+---
 
-0.5 (2021-02-15)
+- Change of licence and copyright
+- PR#1: Raise NistException on empty and unterminated buffers in Message.parse (thanks to sainakakkar2006)
+
+0.6 (2025-10-26)
+----------------
+
+- Add support for Python up to 3.14
+- Provide additional aliases for type 15 records
+
+0.5 (2022-01-14)
 ----------------
 
 - Add Python 3.10

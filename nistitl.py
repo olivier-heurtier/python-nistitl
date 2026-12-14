@@ -110,8 +110,8 @@ import enum
 
 __version__ = "0.7a"
 __author__ = "Olivier Heurtier"
-__copyright__ = "IDEMIA"
-__license__ = "CeCILL-C"
+__copyright__ = "Olivier Heurtier"
+__license__ = "Apache-2.0"
 
 RE_TAG_LEN = re.compile(b'(?P<record>\\d+)\\.(?P<tag>\\d+)\\:(?P<value>\\d+)')
 RE_TAG_BEGIN = re.compile(r'(?P<record>\d+)\.(?P<tag>\d+)\:')

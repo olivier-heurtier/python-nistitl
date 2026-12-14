@@ -7,6 +7,7 @@ Release History
 
 - Change of licence and copyright
 - PR#1: Raise NistException on empty and unterminated buffers in Message.parse (thanks to sainakakkar2006)
+- Add support of Python 3.15 - drop Python 3.10
 
 0.6 (2025-10-26)
 ----------------
